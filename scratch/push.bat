@@ -1,7 +1,6 @@
 cd /d "c:\Users\arpit\OneDrive\Desktop\tax strategizer\Tax-Strategizer"
-rmdir /s /q .git
-git init -b main
-git remote add origin https://github.com/arpitpachoriya1672005-prog/Data-Pipeline-Observability-Monitoring-system.git
+git config user.name "Arpit Pachoriya"
+git config user.email "arpitpachoriya1672005-prog@users.noreply.github.com"
 
 git add src/main.jsx src/App.jsx src/styles.css index.html package.json
 git commit -m "Initialize TaxCanvas frontend foundation and global styles"
